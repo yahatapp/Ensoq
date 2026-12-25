@@ -62,7 +62,7 @@ Commit the `aidlc/` workspace tree — the record (state, the per-clone audit sh
 
 ## Ensoq Project & Design System Context
 
-- **Product Seed**: [docs/product-seed.md](docs/product-seed.md) — English technical speed-reading Web/PWA (Ensoq), structured JSON sentence-split `{ en, ja }` architecture on Cloudflare Workers + Gemini API options.
+- **Product Seed**: [docs/product-seed.md](docs/product-seed.md) — English technical speed-reading Web/PWA (Ensoq), structured JSON sentence-split `{ en, ja }` architecture on Cloudflare Workers + Workers AI.
 - **Environment & Extended Flow**: [docs/environment-setup.md](docs/environment-setup.md) — Default AI-DLC v2 scope is **`m3-design-mvp`** (configured in `aidlc.settings.json`), powered by the local `aidlc-plugins/m3-design/` plugin.
 - **Design System Charter**: [DESIGN.md](DESIGN.md) — **Material Design 3 (M3)** baseline, 3-tier W3C DTCG tokens under `design/tokens/`, compiled via `pnpm run tokens:build`, audited via `pnpm run tokens:audit`.
 - **Workspace Skills**: `.agents/skills/material-design-3/`, `.agents/skills/design-system-tokens/`, `.agents/skills/ux-ia-interaction/`, `.agents/skills/figma-design-workflow/`.
