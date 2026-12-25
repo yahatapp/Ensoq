@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "name": "m3-design",
+  "files": [
+    {
+      "path": ".codex/agents/m3-design-ui-engineer-agent.md",
+      "sha256": "sha256:2a71d888614370b942a4f8b4aa760772db2f0bf81dc774038846c20c28237700"
+    },
+    {
+      "path": ".codex/agents/m3-design-ux-architect-agent.md",
+      "sha256": "sha256:a7b8f74ba7e9ea2183fee393737a2caaac56c63cd6246cfcc5403f0349653662"
+    },
+    {
+      "path": ".codex/aidlc-common/stages/ideation/m3-design-ia-ux.md",
+      "sha256": "sha256:5e7d04bba3e41c95081c35b5122fb6b8a61d0c6486c658e7c224b9039469710e"
+    },
+    {
+      "path": ".codex/aidlc-common/stages/inception/m3-design-figma-wireframe.md",
+      "sha256": "sha256:7e9f83334e7866f5f9a89f31555a65dc9448a4d4c2e79da800705378425a8728"
+    },
+    {
+      "path": ".codex/aidlc-common/stages/inception/m3-design-system-tokens.md",
+      "sha256": "sha256:c53cb6e6e8ad6fc3baf4df3066caae61661b5c99311a491b7c478e1970580001"
+    },
+    {
+      "path": ".codex/knowledge/m3-design-ui-engineer-agent/methodology.md",
+      "sha256": "sha256:97ab93c370bacb3a07f8a0d34b64dd2d477b9a93ab2f44c3c94fe654ea29bd3a"
+    },
+    {
+      "path": ".codex/knowledge/m3-design-ux-architect-agent/methodology.md",
+      "sha256": "sha256:2997c56b8218f647e70f4d6bbf4d3a0eb8c13d68ae6bd563515356732d0039ab"
+    },
+    {
+      "path": ".codex/scopes/m3-design-mvp.md",
+      "sha256": "sha256:40a56858ffd4cbd9526d3205f75e91850cb48b0bc1b8e9aea05e14a161b3d08c"
+    },
+    {
+      "path": ".codex/sensors/aidlc-m3-design-token-audit.md",
+      "sha256": "sha256:2e316bb35fddbc92db9d1266ef1896c44485d019b52c9dd69f94473bde4bd18c"
+    },
+    {
+      "path": ".codex/tools/aidlc-sensor-m3-design-token-audit.ts",
+      "sha256": "sha256:ad6785bea6375feb92e06271e4f2c511e4b40b6153239e645cc37df61a6319ac"
+    }
+  ]
+}

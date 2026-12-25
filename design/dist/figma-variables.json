@@ -1,0 +1,1342 @@
+{
+  "schemaVersion": 1,
+  "source": "M3 light semantic color roles generated from seed #1A6B6B (contrast 0)",
+  "collections": [
+    {
+      "name": "M3 Color Roles",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "md/sys/color/primary",
+          "cssVar": "--md-sys-color-primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.4157,
+              "b": 0.4157,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.502,
+              "g": 0.8353,
+              "b": 0.8314,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#006a6a",
+            "Dark": "#80d5d4"
+          }
+        },
+        {
+          "name": "md/sys/color/on-primary",
+          "cssVar": "--md-sys-color-on-primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0.2157,
+              "b": 0.2157,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ffffff",
+            "Dark": "#003737"
+          }
+        },
+        {
+          "name": "md/sys/color/primary-container",
+          "cssVar": "--md-sys-color-primary-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.6118,
+              "g": 0.9451,
+              "b": 0.9412,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0.3098,
+              "b": 0.3137,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#9cf1f0",
+            "Dark": "#004f50"
+          }
+        },
+        {
+          "name": "md/sys/color/on-primary-container",
+          "cssVar": "--md-sys-color-on-primary-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3098,
+              "b": 0.3137,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6118,
+              "g": 0.9451,
+              "b": 0.9412,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#004f50",
+            "Dark": "#9cf1f0"
+          }
+        },
+        {
+          "name": "md/sys/color/primary-fixed",
+          "cssVar": "--md-sys-color-primary-fixed",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.6118,
+              "g": 0.9451,
+              "b": 0.9412,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6118,
+              "g": 0.9451,
+              "b": 0.9412,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#9cf1f0",
+            "Dark": "#9cf1f0"
+          }
+        },
+        {
+          "name": "md/sys/color/on-primary-fixed",
+          "cssVar": "--md-sys-color-on-primary-fixed",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.1255,
+              "b": 0.1255,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0.1255,
+              "b": 0.1255,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#002020",
+            "Dark": "#002020"
+          }
+        },
+        {
+          "name": "md/sys/color/primary-fixed-dim",
+          "cssVar": "--md-sys-color-primary-fixed-dim",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.502,
+              "g": 0.8353,
+              "b": 0.8314,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.502,
+              "g": 0.8353,
+              "b": 0.8314,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#80d5d4",
+            "Dark": "#80d5d4"
+          }
+        },
+        {
+          "name": "md/sys/color/on-primary-fixed-variant",
+          "cssVar": "--md-sys-color-on-primary-fixed-variant",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.3098,
+              "b": 0.3137,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0.3098,
+              "b": 0.3137,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#004f50",
+            "Dark": "#004f50"
+          }
+        },
+        {
+          "name": "md/sys/color/secondary",
+          "cssVar": "--md-sys-color-secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.2902,
+              "g": 0.3882,
+              "b": 0.3882,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6902,
+              "g": 0.8,
+              "b": 0.7961,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#4a6363",
+            "Dark": "#b0cccb"
+          }
+        },
+        {
+          "name": "md/sys/color/on-secondary",
+          "cssVar": "--md-sys-color-on-secondary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1059,
+              "g": 0.2078,
+              "b": 0.2039,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ffffff",
+            "Dark": "#1b3534"
+          }
+        },
+        {
+          "name": "md/sys/color/secondary-container",
+          "cssVar": "--md-sys-color-secondary-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8,
+              "g": 0.9098,
+              "b": 0.9059,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1961,
+              "g": 0.2941,
+              "b": 0.2941,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#cce8e7",
+            "Dark": "#324b4b"
+          }
+        },
+        {
+          "name": "md/sys/color/on-secondary-container",
+          "cssVar": "--md-sys-color-on-secondary-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.1961,
+              "g": 0.2941,
+              "b": 0.2941,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8,
+              "g": 0.9098,
+              "b": 0.9059,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#324b4b",
+            "Dark": "#cce8e7"
+          }
+        },
+        {
+          "name": "md/sys/color/secondary-fixed",
+          "cssVar": "--md-sys-color-secondary-fixed",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8,
+              "g": 0.9098,
+              "b": 0.9059,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8,
+              "g": 0.9098,
+              "b": 0.9059,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#cce8e7",
+            "Dark": "#cce8e7"
+          }
+        },
+        {
+          "name": "md/sys/color/on-secondary-fixed",
+          "cssVar": "--md-sys-color-on-secondary-fixed",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.0196,
+              "g": 0.1216,
+              "b": 0.1216,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0196,
+              "g": 0.1216,
+              "b": 0.1216,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#051f1f",
+            "Dark": "#051f1f"
+          }
+        },
+        {
+          "name": "md/sys/color/secondary-fixed-dim",
+          "cssVar": "--md-sys-color-secondary-fixed-dim",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.6902,
+              "g": 0.8,
+              "b": 0.7961,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.6902,
+              "g": 0.8,
+              "b": 0.7961,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#b0cccb",
+            "Dark": "#b0cccb"
+          }
+        },
+        {
+          "name": "md/sys/color/on-secondary-fixed-variant",
+          "cssVar": "--md-sys-color-on-secondary-fixed-variant",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.1961,
+              "g": 0.2941,
+              "b": 0.2941,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1961,
+              "g": 0.2941,
+              "b": 0.2941,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#324b4b",
+            "Dark": "#324b4b"
+          }
+        },
+        {
+          "name": "md/sys/color/tertiary",
+          "cssVar": "--md-sys-color-tertiary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.2941,
+              "g": 0.3765,
+              "b": 0.4863,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.702,
+              "g": 0.7843,
+              "b": 0.9098,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#4b607c",
+            "Dark": "#b3c8e8"
+          }
+        },
+        {
+          "name": "md/sys/color/on-tertiary",
+          "cssVar": "--md-sys-color-on-tertiary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1098,
+              "g": 0.1922,
+              "b": 0.2941,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ffffff",
+            "Dark": "#1c314b"
+          }
+        },
+        {
+          "name": "md/sys/color/tertiary-container",
+          "cssVar": "--md-sys-color-tertiary-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8275,
+              "g": 0.8941,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.2824,
+              "b": 0.3882,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#d3e4ff",
+            "Dark": "#334863"
+          }
+        },
+        {
+          "name": "md/sys/color/on-tertiary-container",
+          "cssVar": "--md-sys-color-on-tertiary-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.2,
+              "g": 0.2824,
+              "b": 0.3882,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8275,
+              "g": 0.8941,
+              "b": 1,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#334863",
+            "Dark": "#d3e4ff"
+          }
+        },
+        {
+          "name": "md/sys/color/tertiary-fixed",
+          "cssVar": "--md-sys-color-tertiary-fixed",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8275,
+              "g": 0.8941,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8275,
+              "g": 0.8941,
+              "b": 1,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#d3e4ff",
+            "Dark": "#d3e4ff"
+          }
+        },
+        {
+          "name": "md/sys/color/on-tertiary-fixed",
+          "cssVar": "--md-sys-color-on-tertiary-fixed",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.0157,
+              "g": 0.1098,
+              "b": 0.2078,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0157,
+              "g": 0.1098,
+              "b": 0.2078,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#041c35",
+            "Dark": "#041c35"
+          }
+        },
+        {
+          "name": "md/sys/color/tertiary-fixed-dim",
+          "cssVar": "--md-sys-color-tertiary-fixed-dim",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.702,
+              "g": 0.7843,
+              "b": 0.9098,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.702,
+              "g": 0.7843,
+              "b": 0.9098,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#b3c8e8",
+            "Dark": "#b3c8e8"
+          }
+        },
+        {
+          "name": "md/sys/color/on-tertiary-fixed-variant",
+          "cssVar": "--md-sys-color-on-tertiary-fixed-variant",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.2,
+              "g": 0.2824,
+              "b": 0.3882,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2,
+              "g": 0.2824,
+              "b": 0.3882,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#334863",
+            "Dark": "#334863"
+          }
+        },
+        {
+          "name": "md/sys/color/error",
+          "cssVar": "--md-sys-color-error",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.7294,
+              "g": 0.102,
+              "b": 0.102,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.7059,
+              "b": 0.6706,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ba1a1a",
+            "Dark": "#ffb4ab"
+          }
+        },
+        {
+          "name": "md/sys/color/on-error",
+          "cssVar": "--md-sys-color-on-error",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.4118,
+              "g": 0,
+              "b": 0.0196,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ffffff",
+            "Dark": "#690005"
+          }
+        },
+        {
+          "name": "md/sys/color/error-container",
+          "cssVar": "--md-sys-color-error-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 1,
+              "g": 0.8549,
+              "b": 0.8392,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.5765,
+              "g": 0,
+              "b": 0.0392,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ffdad6",
+            "Dark": "#93000a"
+          }
+        },
+        {
+          "name": "md/sys/color/on-error-container",
+          "cssVar": "--md-sys-color-on-error-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.5765,
+              "g": 0,
+              "b": 0.0392,
+              "a": 1
+            },
+            "Dark": {
+              "r": 1,
+              "g": 0.8549,
+              "b": 0.8392,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#93000a",
+            "Dark": "#ffdad6"
+          }
+        },
+        {
+          "name": "md/sys/color/background",
+          "cssVar": "--md-sys-color-background",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.9569,
+              "g": 0.9843,
+              "b": 0.9804,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0549,
+              "g": 0.0824,
+              "b": 0.0784,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#f4fbfa",
+            "Dark": "#0e1514"
+          }
+        },
+        {
+          "name": "md/sys/color/on-background",
+          "cssVar": "--md-sys-color-on-background",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.0863,
+              "g": 0.1137,
+              "b": 0.1137,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8667,
+              "g": 0.8941,
+              "b": 0.8902,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#161d1d",
+            "Dark": "#dde4e3"
+          }
+        },
+        {
+          "name": "md/sys/color/surface",
+          "cssVar": "--md-sys-color-surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.9569,
+              "g": 0.9843,
+              "b": 0.9804,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0549,
+              "g": 0.0824,
+              "b": 0.0784,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#f4fbfa",
+            "Dark": "#0e1514"
+          }
+        },
+        {
+          "name": "md/sys/color/on-surface",
+          "cssVar": "--md-sys-color-on-surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.0863,
+              "g": 0.1137,
+              "b": 0.1137,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8667,
+              "g": 0.8941,
+              "b": 0.8902,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#161d1d",
+            "Dark": "#dde4e3"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-variant",
+          "cssVar": "--md-sys-color-surface-variant",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8549,
+              "g": 0.898,
+              "b": 0.8941,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2471,
+              "g": 0.2863,
+              "b": 0.2824,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#dae5e4",
+            "Dark": "#3f4948"
+          }
+        },
+        {
+          "name": "md/sys/color/on-surface-variant",
+          "cssVar": "--md-sys-color-on-surface-variant",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.2471,
+              "g": 0.2863,
+              "b": 0.2824,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.7451,
+              "g": 0.7882,
+              "b": 0.7843,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#3f4948",
+            "Dark": "#bec9c8"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-dim",
+          "cssVar": "--md-sys-color-surface-dim",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8353,
+              "g": 0.8588,
+              "b": 0.8549,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0549,
+              "g": 0.0824,
+              "b": 0.0784,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#d5dbda",
+            "Dark": "#0e1514"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-bright",
+          "cssVar": "--md-sys-color-surface-bright",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.9569,
+              "g": 0.9843,
+              "b": 0.9804,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2039,
+              "g": 0.2275,
+              "b": 0.2275,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#f4fbfa",
+            "Dark": "#343a3a"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-container-lowest",
+          "cssVar": "--md-sys-color-surface-container-lowest",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0353,
+              "g": 0.0588,
+              "b": 0.0588,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ffffff",
+            "Dark": "#090f0f"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-container-low",
+          "cssVar": "--md-sys-color-surface-container-low",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.9373,
+              "g": 0.9608,
+              "b": 0.9569,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.0863,
+              "g": 0.1137,
+              "b": 0.1137,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#eff5f4",
+            "Dark": "#161d1d"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-container",
+          "cssVar": "--md-sys-color-surface-container",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.9137,
+              "g": 0.9373,
+              "b": 0.9333,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.102,
+              "g": 0.1294,
+              "b": 0.1294,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#e9efee",
+            "Dark": "#1a2121"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-container-high",
+          "cssVar": "--md-sys-color-surface-container-high",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8902,
+              "g": 0.9137,
+              "b": 0.9137,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1451,
+              "g": 0.1686,
+              "b": 0.1686,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#e3e9e9",
+            "Dark": "#252b2b"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-container-highest",
+          "cssVar": "--md-sys-color-surface-container-highest",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.8667,
+              "g": 0.8941,
+              "b": 0.8902,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1843,
+              "g": 0.2118,
+              "b": 0.2118,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#dde4e3",
+            "Dark": "#2f3636"
+          }
+        },
+        {
+          "name": "md/sys/color/outline",
+          "cssVar": "--md-sys-color-outline",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.4353,
+              "g": 0.4745,
+              "b": 0.4745,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.5333,
+              "g": 0.5765,
+              "b": 0.5725,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#6f7979",
+            "Dark": "#889392"
+          }
+        },
+        {
+          "name": "md/sys/color/outline-variant",
+          "cssVar": "--md-sys-color-outline-variant",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.7451,
+              "g": 0.7882,
+              "b": 0.7843,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.2471,
+              "g": 0.2863,
+              "b": 0.2824,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#bec9c8",
+            "Dark": "#3f4948"
+          }
+        },
+        {
+          "name": "md/sys/color/shadow",
+          "cssVar": "--md-sys-color-shadow",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#000000",
+            "Dark": "#000000"
+          }
+        },
+        {
+          "name": "md/sys/color/scrim",
+          "cssVar": "--md-sys-color-scrim",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#000000",
+            "Dark": "#000000"
+          }
+        },
+        {
+          "name": "md/sys/color/inverse-surface",
+          "cssVar": "--md-sys-color-inverse-surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.1686,
+              "g": 0.1961,
+              "b": 0.1922,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.8667,
+              "g": 0.8941,
+              "b": 0.8902,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#2b3231",
+            "Dark": "#dde4e3"
+          }
+        },
+        {
+          "name": "md/sys/color/inverse-on-surface",
+          "cssVar": "--md-sys-color-inverse-on-surface",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.9255,
+              "g": 0.949,
+              "b": 0.9451,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.1686,
+              "g": 0.1961,
+              "b": 0.1922,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#ecf2f1",
+            "Dark": "#2b3231"
+          }
+        },
+        {
+          "name": "md/sys/color/inverse-primary",
+          "cssVar": "--md-sys-color-inverse-primary",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0.502,
+              "g": 0.8353,
+              "b": 0.8314,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0,
+              "g": 0.4157,
+              "b": 0.4157,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#80d5d4",
+            "Dark": "#006a6a"
+          }
+        },
+        {
+          "name": "md/sys/color/surface-tint",
+          "cssVar": "--md-sys-color-surface-tint",
+          "type": "COLOR",
+          "valuesByMode": {
+            "Light": {
+              "r": 0,
+              "g": 0.4157,
+              "b": 0.4157,
+              "a": 1
+            },
+            "Dark": {
+              "r": 0.502,
+              "g": 0.8353,
+              "b": 0.8314,
+              "a": 1
+            }
+          },
+          "hexByMode": {
+            "Light": "#006a6a",
+            "Dark": "#80d5d4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "M3 Dimensions",
+      "modes": [
+        "Default"
+      ],
+      "variables": [
+        {
+          "name": "md/sys/shape/corner/none",
+          "cssVar": "--md-sys-shape-corner-none",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 0
+          }
+        },
+        {
+          "name": "md/sys/shape/corner/extra-small",
+          "cssVar": "--md-sys-shape-corner-extra-small",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 4
+          }
+        },
+        {
+          "name": "md/sys/shape/corner/small",
+          "cssVar": "--md-sys-shape-corner-small",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 8
+          }
+        },
+        {
+          "name": "md/sys/shape/corner/medium",
+          "cssVar": "--md-sys-shape-corner-medium",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 12
+          }
+        },
+        {
+          "name": "md/sys/shape/corner/large",
+          "cssVar": "--md-sys-shape-corner-large",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 16
+          }
+        },
+        {
+          "name": "md/sys/shape/corner/extra-large",
+          "cssVar": "--md-sys-shape-corner-extra-large",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 28
+          }
+        },
+        {
+          "name": "md/sys/shape/corner/full",
+          "cssVar": "--md-sys-shape-corner-full",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 9999
+          }
+        },
+        {
+          "name": "md/sys/spacing/0",
+          "cssVar": "--md-sys-spacing-0",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 0
+          }
+        },
+        {
+          "name": "md/sys/spacing/1",
+          "cssVar": "--md-sys-spacing-1",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 4
+          }
+        },
+        {
+          "name": "md/sys/spacing/2",
+          "cssVar": "--md-sys-spacing-2",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 8
+          }
+        },
+        {
+          "name": "md/sys/spacing/3",
+          "cssVar": "--md-sys-spacing-3",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 12
+          }
+        },
+        {
+          "name": "md/sys/spacing/4",
+          "cssVar": "--md-sys-spacing-4",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 16
+          }
+        },
+        {
+          "name": "md/sys/spacing/5",
+          "cssVar": "--md-sys-spacing-5",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 20
+          }
+        },
+        {
+          "name": "md/sys/spacing/6",
+          "cssVar": "--md-sys-spacing-6",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 24
+          }
+        },
+        {
+          "name": "md/sys/spacing/8",
+          "cssVar": "--md-sys-spacing-8",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 32
+          }
+        },
+        {
+          "name": "md/sys/spacing/10",
+          "cssVar": "--md-sys-spacing-10",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 40
+          }
+        },
+        {
+          "name": "md/sys/spacing/12",
+          "cssVar": "--md-sys-spacing-12",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 48
+          }
+        },
+        {
+          "name": "md/sys/spacing/16",
+          "cssVar": "--md-sys-spacing-16",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 64
+          }
+        },
+        {
+          "name": "md/sys/breakpoint/compact",
+          "cssVar": "--md-sys-breakpoint-compact",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 0
+          }
+        },
+        {
+          "name": "md/sys/breakpoint/medium",
+          "cssVar": "--md-sys-breakpoint-medium",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 600
+          }
+        },
+        {
+          "name": "md/sys/breakpoint/expanded",
+          "cssVar": "--md-sys-breakpoint-expanded",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 840
+          }
+        },
+        {
+          "name": "md/sys/breakpoint/large",
+          "cssVar": "--md-sys-breakpoint-large",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 1200
+          }
+        },
+        {
+          "name": "md/sys/breakpoint/extra-large",
+          "cssVar": "--md-sys-breakpoint-extra-large",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 1600
+          }
+        },
+        {
+          "name": "md/sys/touch-target/min",
+          "cssVar": "--md-sys-touch-target-min",
+          "type": "FLOAT",
+          "valuesByMode": {
+            "Default": 48
+          }
+        }
+      ]
+    }
+  ]
+}

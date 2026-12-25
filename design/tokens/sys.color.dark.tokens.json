@@ -1,0 +1,205 @@
+{
+  "$description": "M3 dark semantic color roles generated from seed #1A6B6B (contrast 0)",
+  "md": {
+    "sys": {
+      "color": {
+        "primary": {
+          "$type": "color",
+          "$value": "#80D5D4"
+        },
+        "on-primary": {
+          "$type": "color",
+          "$value": "#003737"
+        },
+        "primary-container": {
+          "$type": "color",
+          "$value": "#004F50"
+        },
+        "on-primary-container": {
+          "$type": "color",
+          "$value": "#9CF1F0"
+        },
+        "primary-fixed": {
+          "$type": "color",
+          "$value": "#9CF1F0"
+        },
+        "on-primary-fixed": {
+          "$type": "color",
+          "$value": "#002020"
+        },
+        "primary-fixed-dim": {
+          "$type": "color",
+          "$value": "#80D5D4"
+        },
+        "on-primary-fixed-variant": {
+          "$type": "color",
+          "$value": "#004F50"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#B0CCCB"
+        },
+        "on-secondary": {
+          "$type": "color",
+          "$value": "#1B3534"
+        },
+        "secondary-container": {
+          "$type": "color",
+          "$value": "#324B4B"
+        },
+        "on-secondary-container": {
+          "$type": "color",
+          "$value": "#CCE8E7"
+        },
+        "secondary-fixed": {
+          "$type": "color",
+          "$value": "#CCE8E7"
+        },
+        "on-secondary-fixed": {
+          "$type": "color",
+          "$value": "#051F1F"
+        },
+        "secondary-fixed-dim": {
+          "$type": "color",
+          "$value": "#B0CCCB"
+        },
+        "on-secondary-fixed-variant": {
+          "$type": "color",
+          "$value": "#324B4B"
+        },
+        "tertiary": {
+          "$type": "color",
+          "$value": "#B3C8E8"
+        },
+        "on-tertiary": {
+          "$type": "color",
+          "$value": "#1C314B"
+        },
+        "tertiary-container": {
+          "$type": "color",
+          "$value": "#334863"
+        },
+        "on-tertiary-container": {
+          "$type": "color",
+          "$value": "#D3E4FF"
+        },
+        "tertiary-fixed": {
+          "$type": "color",
+          "$value": "#D3E4FF"
+        },
+        "on-tertiary-fixed": {
+          "$type": "color",
+          "$value": "#041C35"
+        },
+        "tertiary-fixed-dim": {
+          "$type": "color",
+          "$value": "#B3C8E8"
+        },
+        "on-tertiary-fixed-variant": {
+          "$type": "color",
+          "$value": "#334863"
+        },
+        "error": {
+          "$type": "color",
+          "$value": "#FFB4AB"
+        },
+        "on-error": {
+          "$type": "color",
+          "$value": "#690005"
+        },
+        "error-container": {
+          "$type": "color",
+          "$value": "#93000A"
+        },
+        "on-error-container": {
+          "$type": "color",
+          "$value": "#FFDAD6"
+        },
+        "background": {
+          "$type": "color",
+          "$value": "#0E1514"
+        },
+        "on-background": {
+          "$type": "color",
+          "$value": "#DDE4E3"
+        },
+        "surface": {
+          "$type": "color",
+          "$value": "#0E1514"
+        },
+        "on-surface": {
+          "$type": "color",
+          "$value": "#DDE4E3"
+        },
+        "surface-variant": {
+          "$type": "color",
+          "$value": "#3F4948"
+        },
+        "on-surface-variant": {
+          "$type": "color",
+          "$value": "#BEC9C8"
+        },
+        "surface-dim": {
+          "$type": "color",
+          "$value": "#0E1514"
+        },
+        "surface-bright": {
+          "$type": "color",
+          "$value": "#343A3A"
+        },
+        "surface-container-lowest": {
+          "$type": "color",
+          "$value": "#090F0F"
+        },
+        "surface-container-low": {
+          "$type": "color",
+          "$value": "#161D1D"
+        },
+        "surface-container": {
+          "$type": "color",
+          "$value": "#1A2121"
+        },
+        "surface-container-high": {
+          "$type": "color",
+          "$value": "#252B2B"
+        },
+        "surface-container-highest": {
+          "$type": "color",
+          "$value": "#2F3636"
+        },
+        "outline": {
+          "$type": "color",
+          "$value": "#889392"
+        },
+        "outline-variant": {
+          "$type": "color",
+          "$value": "#3F4948"
+        },
+        "shadow": {
+          "$type": "color",
+          "$value": "#000000"
+        },
+        "scrim": {
+          "$type": "color",
+          "$value": "#000000"
+        },
+        "inverse-surface": {
+          "$type": "color",
+          "$value": "#DDE4E3"
+        },
+        "inverse-on-surface": {
+          "$type": "color",
+          "$value": "#2B3231"
+        },
+        "inverse-primary": {
+          "$type": "color",
+          "$value": "#006A6A"
+        },
+        "surface-tint": {
+          "$type": "color",
+          "$value": "#80D5D4"
+        }
+      }
+    }
+  }
+}

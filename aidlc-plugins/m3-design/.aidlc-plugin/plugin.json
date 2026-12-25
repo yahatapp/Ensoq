@@ -1,0 +1,24 @@
+{
+  "name": "m3-design",
+  "version": "0.1.0",
+  "description": "Material Design 3, UX/IA, W3C DTCG design token, and Figma wireframe extended MVP workflow for AI-DLC v2.",
+  "author": {
+    "name": "Ensoq"
+  },
+  "dependencies": [
+    "core"
+  ],
+  "aidlc": {
+    "rulesLevel": "project",
+    "contributes": {
+      "stages": "stages/",
+      "overlays": "contributions/",
+      "agents": "agents/",
+      "scopes": "scopes/",
+      "knowledge": "knowledge/",
+      "sensors": "sensors/",
+      "tools": "tools/",
+      "memory": "memory/"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "templates": {
+    "templates/m3-design-figma-handoff.md": {
+      "sha256": "76617e684f179fb2c4ba64c76d0a84ae08e83db63f9b1756e0d5c61fa26c225e",
+      "kept": []
+    },
+    "templates/m3-design-information-architecture.md": {
+      "sha256": "877a900a92ba80a02ffb88522e76686dfaac15fdaf4036da125145b9bd752c2e",
+      "kept": []
+    },
+    "templates/m3-design-token-spec.md": {
+      "sha256": "3c7e6fab0ef09f219ac95402e6faf0caf544da6705886a825fb9edd4cdd68f2c",
+      "kept": []
+    }
+  }
+}

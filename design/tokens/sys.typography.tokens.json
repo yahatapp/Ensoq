@@ -1,0 +1,131 @@
+{
+  "md": {
+    "sys": {
+      "typescale": {
+        "font": {
+          "brand": {
+            "$type": "fontFamily",
+            "$value": "\"Inter\", \"Noto Sans JP\", system-ui, -apple-system, sans-serif",
+            "$description": "Display and headline font family (EN + JA companion)"
+          },
+          "plain": {
+            "$type": "fontFamily",
+            "$value": "\"Inter\", \"Noto Sans JP\", system-ui, -apple-system, sans-serif",
+            "$description": "Body and UI font family tuned for bilingual speed reading"
+          },
+          "mono": {
+            "$type": "fontFamily",
+            "$value": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+            "$description": "Monospace font for technical tokens, code snippets, and AI reasoning logs"
+          }
+        },
+        "display-large": {
+          "size": { "$type": "dimension", "$value": "3.5625rem" },
+          "line-height": { "$type": "dimension", "$value": "4rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "-0.015625rem" }
+        },
+        "display-medium": {
+          "size": { "$type": "dimension", "$value": "2.8125rem" },
+          "line-height": { "$type": "dimension", "$value": "3.25rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0rem" }
+        },
+        "display-small": {
+          "size": { "$type": "dimension", "$value": "2.25rem" },
+          "line-height": { "$type": "dimension", "$value": "2.75rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0rem" }
+        },
+        "headline-large": {
+          "size": { "$type": "dimension", "$value": "2rem" },
+          "line-height": { "$type": "dimension", "$value": "2.5rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0rem" }
+        },
+        "headline-medium": {
+          "size": { "$type": "dimension", "$value": "1.75rem" },
+          "line-height": { "$type": "dimension", "$value": "2.25rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0rem" }
+        },
+        "headline-small": {
+          "size": { "$type": "dimension", "$value": "1.5rem" },
+          "line-height": { "$type": "dimension", "$value": "2rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0rem" }
+        },
+        "title-large": {
+          "size": { "$type": "dimension", "$value": "1.375rem" },
+          "line-height": { "$type": "dimension", "$value": "1.75rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0rem" }
+        },
+        "title-medium": {
+          "size": { "$type": "dimension", "$value": "1rem" },
+          "line-height": { "$type": "dimension", "$value": "1.5rem" },
+          "weight": { "$type": "fontWeight", "$value": 500 },
+          "tracking": { "$type": "dimension", "$value": "0.009375rem" }
+        },
+        "title-small": {
+          "size": { "$type": "dimension", "$value": "0.875rem" },
+          "line-height": { "$type": "dimension", "$value": "1.25rem" },
+          "weight": { "$type": "fontWeight", "$value": 500 },
+          "tracking": { "$type": "dimension", "$value": "0.00625rem" }
+        },
+        "body-large": {
+          "size": { "$type": "dimension", "$value": "1rem" },
+          "line-height": { "$type": "dimension", "$value": "1.625rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0.015rem" }
+        },
+        "body-medium": {
+          "size": { "$type": "dimension", "$value": "0.875rem" },
+          "line-height": { "$type": "dimension", "$value": "1.375rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0.015625rem" }
+        },
+        "body-small": {
+          "size": { "$type": "dimension", "$value": "0.75rem" },
+          "line-height": { "$type": "dimension", "$value": "1rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "tracking": { "$type": "dimension", "$value": "0.025rem" }
+        },
+        "label-large": {
+          "size": { "$type": "dimension", "$value": "0.875rem" },
+          "line-height": { "$type": "dimension", "$value": "1.25rem" },
+          "weight": { "$type": "fontWeight", "$value": 500 },
+          "tracking": { "$type": "dimension", "$value": "0.00625rem" }
+        },
+        "label-medium": {
+          "size": { "$type": "dimension", "$value": "0.75rem" },
+          "line-height": { "$type": "dimension", "$value": "1rem" },
+          "weight": { "$type": "fontWeight", "$value": 500 },
+          "tracking": { "$type": "dimension", "$value": "0.03125rem" }
+        },
+        "label-small": {
+          "size": { "$type": "dimension", "$value": "0.6875rem" },
+          "line-height": { "$type": "dimension", "$value": "1rem" },
+          "weight": { "$type": "fontWeight", "$value": 500 },
+          "tracking": { "$type": "dimension", "$value": "0.03125rem" }
+        },
+        "reading-en": {
+          "size": { "$type": "dimension", "$value": "1.125rem" },
+          "line-height": { "$type": "dimension", "$value": "1.875rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 },
+          "max-measure": { "$type": "dimension", "$value": "68ch" }
+        },
+        "reading-ja": {
+          "size": { "$type": "dimension", "$value": "0.9375rem" },
+          "line-height": { "$type": "dimension", "$value": "1.625rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 }
+        },
+        "reading-mono": {
+          "size": { "$type": "dimension", "$value": "0.875rem" },
+          "line-height": { "$type": "dimension", "$value": "1.5rem" },
+          "weight": { "$type": "fontWeight", "$value": 400 }
+        }
+      }
+    }
+  }
+}
