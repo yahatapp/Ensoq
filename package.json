@@ -3,16 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Ensoq — English technical speed-reading Web/PWA (environment, AI-DLC v2 m3-design workflow, and M3 design token tooling).",
+  "description": "Ensoq — English technical speed-reading Web/PWA (M3 design token tooling and workspace setup).",
   "scripts": {
     "tokens:generate-m3": "node scripts/design/generate-m3-tokens.mjs",
     "tokens:build": "node scripts/design/build-tokens.mjs",
-    "tokens:audit": "node scripts/design/audit-tokens.mjs",
-    "aidlc:doctor": "aidlc doctor",
-    "aidlc:plugin:validate": "aidlc engine plugin validate aidlc-plugins/m3-design",
-    "aidlc:plugin:build": "aidlc engine plugin build codex .codex/aidlc-plugins/m3-design --plugin-root aidlc-plugins/m3-design",
-    "aidlc:plugin:list": "AIDLC_PLUGIN_ROOT=$PWD/.codex/aidlc-plugins/m3-design AIDLC_PROJECT_DIR=$PWD AIDLC_HARNESS_DIR=.codex aidlc engine plugin list --verbose",
-    "aidlc:plugin:sync": "AIDLC_PLUGIN_ROOT=$PWD/.codex/aidlc-plugins/m3-design AIDLC_PROJECT_DIR=$PWD AIDLC_HARNESS_DIR=.codex aidlc engine plugin sync"
+    "tokens:audit": "node scripts/design/audit-tokens.mjs"
   },
   "devDependencies": {
     "@material/material-color-utilities": "^0.3.0",

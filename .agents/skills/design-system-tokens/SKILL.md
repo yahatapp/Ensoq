@@ -34,8 +34,8 @@ pnpm run tokens:build
 # 3. Audit DTCG schema, WCAG 2.1 AA contrast, and src/ hardcoded values
 pnpm run tokens:audit
 
-# 4. Emit AI-DLC sensor JSON report
-pnpm run tokens:audit -- --report <record>/m3-design-token-audit-summary.json
+# 4. Emit JSON audit report
+pnpm run tokens:audit -- --report <path>/token-audit-summary.json
 ```
 
 ## Strict Rules

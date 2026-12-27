@@ -1,8 +1,0 @@
-{
-  "schema_version": 1,
-  "plugin": "m3-design",
-  "knowledge": [
-    "m3-design-ui-engineer-agent/methodology.md",
-    "m3-design-ux-architect-agent/methodology.md"
-  ]
-}

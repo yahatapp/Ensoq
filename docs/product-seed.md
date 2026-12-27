@@ -37,7 +37,7 @@ Train fast English reading comprehension (*speed-reading / skimming*) specifical
   - Vertex AI via Workers OIDC federation (requires GCP billing account; no permanent free tier)
   - Meta Muse API & Z.ai hosted API (no permanent free tier for developer APIs)
 
-## 4. Planned UI/UX Direction (To Be Detailed in `m3-design-mvp`)
+## 4. Planned UI/UX Direction
 - Calm, low-chrome **Material Design 3** reading workspace.
 - English-first presentation with tap/click/keyboard sentence-level Japanese reveal.
 - Adaptive layout across Compact (mobile PWA bottom nav), Medium (rail), and Expanded (desktop multi-pane).
