@@ -5,7 +5,7 @@ description: Conduct designer-grade Information Architecture, user flow mapping,
 
 # UX, Information Architecture & Interaction Design Skill
 
-Use this skill during Ideation (`m3-design-ia-ux`, `rough-mockups`) and Inception (`refined-mockups`, `user-stories`) to turn product ideas into rigorous, user-centered interaction specifications.
+Use this skill during early product discovery and UI design to turn product ideas into rigorous, user-centered interaction specifications.
 
 ## Ensoq Reading-First UX Principles
 1. **English-first speed reading**: Present clean, distraction-free English technical prose first so the user trains direct English comprehension (e.g., following AI reasoning logs).

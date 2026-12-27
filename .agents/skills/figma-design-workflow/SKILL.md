@@ -5,12 +5,12 @@ description: Use the official Figma Remote MCP server (https://mcp.figma.com/mcp
 
 # Figma Design Workflow Skill (Remote MCP)
 
-Use this skill during `m3-design-figma-wireframe` and Construction UI Units.
+Use this skill when designing wireframes in Figma and during UI implementation.
 
 ## Remote MCP Endpoint
 - Server URL: `https://mcp.figma.com/mcp`
-- Configured in: `.agents/plugins/figma/mcp_config.json`, `.codex/config.toml`, and `.mcp.json`
-- Authentication: OAuth login on first connection (via Antigravity Plugins/MCP UI or Codex MCP auth).
+- Configured in: `.agents/plugins/figma/mcp_config.json` and `.mcp.json`
+- Authentication: OAuth login on first connection (via Antigravity Plugins/MCP UI).
 
 ## End-to-End Workflow
 1. **Verify MCP Availability**: Check whether Figma MCP tools (`get_design_context`, `get_variable_defs`, `get_screenshot`, `create_new_file`, canvas-write tools) are active in the session.
@@ -23,7 +23,7 @@ Use this skill during `m3-design-figma-wireframe` and Construction UI Units.
    - `05_Handoff_Specs` — State matrices, annotations, Code Connect mapping
 3. **Variable Sync**: Import Light/Dark color, spacing, radius, and typography tokens from `design/dist/figma-variables.json`. Bind frames to variables instead of detached hex styles.
 4. **Handoff Output**: Write `m3-design-figma-handoff.md` and `m3-design-figma-node-map.json` linking every screen/component and `UX{x}.{y}.{n}` ID to its Figma `fileKey` and `nodeId`.
-5. **Design-to-Code**: During `code-generation`, call `get_design_context` on target nodes and implement strictly with `--md-sys-*` CSS variables and existing components.
+5. **Design-to-Code**: During UI implementation, call `get_design_context` on target nodes and implement strictly with `--md-sys-*` CSS variables and existing components.
 
 ## Graceful Fallback (When Figma MCP OAuth Is Pending)
 - Never invent or fabricate Figma URLs, file keys, or node IDs.

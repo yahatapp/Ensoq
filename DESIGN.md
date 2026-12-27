@@ -3,7 +3,7 @@
 **Ensoq** follows **Google Material Design 3 (M3)** on Web/PWA platforms, tailored for distraction-free English technical speed-reading and bilingual sentence-by-sentence comprehension.
 
 ## 1. Visual Language & Seed Color
-- **Starter Seed Color**: `#1A6B6B` (Calm technical teal — HCT `H:197 C:32 T:41`, `contrast: 0.0`). This starter seed will be confirmed or refined during the `m3-design-system-tokens` AI-DLC stage.
+- **Starter Seed Color**: `#1A6B6B` (Calm technical teal — HCT `H:197 C:32 T:41`, `contrast: 0.0`). This starter seed can be confirmed or refined before UI implementation using `pnpm run tokens:generate-m3`.
 - **Themes**: Light and Dark themes are first-class (`[data-theme="light" | "dark"]` and `@media (prefers-color-scheme: dark)`).
 - **Hierarchy**: Separate reading surfaces using M3 tonal surface containers (`surface-container-lowest` → `surface-container-highest`) rather than heavy borders or nested card shadows.
 
