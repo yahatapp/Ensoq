@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@material/material-color-utilities": "^0.3.0",
-    "style-dictionary": "^4.4.0",
+    "style-dictionary": "^5.4.4",
     "wrangler": "^4.0.0"
   }
 }
