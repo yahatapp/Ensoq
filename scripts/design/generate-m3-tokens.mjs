@@ -4,7 +4,7 @@
  * from a single seed color using @material/material-color-utilities (HCT).
  *
  * Usage:
- *   node scripts/design/generate-m3-tokens.mjs [--seed "#1A6B6B"] [--contrast 0.0]
+ *   node scripts/design/generate-m3-tokens.mjs [--seed "#F59E0B"] [--contrast 0.0]
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -16,7 +16,7 @@ import {
   hexFromArgb,
 } from "@material/material-color-utilities";
 
-const DEFAULT_SEED = "#1A6B6B";
+const DEFAULT_SEED = "#F59E0B";
 const DEFAULT_CONTRAST = 0.0;
 const TONES = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 98, 99, 100];
 

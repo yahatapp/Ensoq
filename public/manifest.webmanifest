@@ -1,0 +1,17 @@
+{
+  "name": "Ensoq — English Technical Speed-Reading",
+  "short_name": "Ensoq",
+  "description": "Daily English technical digests with in-place sentence-level Japanese swap.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f4",
+  "theme_color": "#825513",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

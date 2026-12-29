@@ -3,15 +3,37 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.21.0",
   "description": "Ensoq — English technical speed-reading Web/PWA (M3 design token tooling and workspace setup).",
   "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cf-typegen": "cf workers types",
+    "db:migrate:local": "cf d1 migrations apply 11111111-1111-4111-8111-111111111111 --local",
+    "deploy": "cf deploy",
+    "deploy:preview": "cf previews deploy",
     "tokens:generate-m3": "node scripts/design/generate-m3-tokens.mjs",
     "tokens:build": "node scripts/design/build-tokens.mjs",
     "tokens:audit": "node scripts/design/audit-tokens.mjs"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@material/material-color-utilities": "^0.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "cf": "^1.4.0",
     "style-dictionary": "^5.4.4",
-    "wrangler": "^4.0.0"
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@line/liff": "^2.32.1",
+    "hono": "^5.0.6",
+    "preact": "^11.3.0"
   }
 }
