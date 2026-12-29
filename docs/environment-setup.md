@@ -8,11 +8,12 @@ This document summarizes the development, design-system, and MCP environment con
 | --- | --- | --- |
 | `@material/material-color-utilities` | `0.3.0` | M3 HCT tonal palette & Light/Dark scheme generation |
 | `style-dictionary` | `4.4.0` | W3C DTCG token compilation (CSS, Tailwind v4, JSON, Figma) |
-| `wrangler` | `4.177.0` | Cloudflare Workers local dev & deployment CLI |
+| `cf` | `1.4.0` | Cloudflare CLI for typed config, local D1 migrations & deployment |
+| `@cloudflare/vite-plugin` | `2.x` | Vite integration using `cloudflare.config.ts` |
 
 Key npm/pnpm scripts:
 ```bash
-pnpm run tokens:generate-m3 -- --seed "#1A6B6B"   # Regenerate M3 HCT color tokens
+pnpm run tokens:generate-m3 -- --seed "#F59E0B"   # Regenerate M3 HCT color tokens
 pnpm run tokens:build                             # Build CSS / Tailwind v4 / JSON / Figma Variables
 pnpm run tokens:audit                             # Validate DTCG schema, WCAG 2.1 AA & src/ hardcodes
 ```
@@ -37,5 +38,5 @@ Configured in:
 *(Note: While Figma OAuth is unauthenticated, emit Auto Layout frame specs + preview files with `sync_status: "pending_figma_oauth"` instead of fabricating Figma URLs or node IDs.)*
 
 ## 3. Pre-Development Checklist
-- [ ] Review `DESIGN.md`, `docs/product-seed.md`, and starter seed color `#1A6B6B`.
+- [ ] Review `DESIGN.md`, `docs/product-seed.md`, and starter seed color `#F59E0B`.
 - [ ] Authenticate Figma Remote MCP before syncing Figma Variables and wireframes.

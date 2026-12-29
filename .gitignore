@@ -4,10 +4,9 @@ node_modules/
 .env
 .env.*
 !.env.example
-.wrangler/
+.cloudflare/
 dist/
 !design/dist/
 coverage/
 *.log
 .DS_Store
-

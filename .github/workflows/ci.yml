@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Audit, Typecheck, Test & Dry-Run Build
+    runs-on: ubuntu-latest
+    env:
+      CF_SEND_TELEMETRY: "false"
+      VITE_APP_MODE: "production"
+      VITE_LIFF_ID: ""
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Audit M3 design tokens
+        run: pnpm run tokens:audit
+
+      - name: Generate Cloudflare types
+        run: pnpm run cf-typegen
+
+      - name: Typecheck
+        run: pnpm run typecheck
+
+      - name: Run unit tests
+        run: pnpm test
+
+      - name: Build for Cloudflare Workers
+        run: pnpm exec cf build
+
+      - name: Validate prebuilt bundle (dry run)
+        run: pnpm exec cf deploy --prebuilt --dry-run
