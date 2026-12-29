@@ -13,6 +13,11 @@ export default defineConfig(({ isPreview }) => {
       entrypoint,
       compatibilityDate: "2026-12-28",
       compatibilityFlags: ["nodejs_compat"],
+      domains: [
+        { hostname: "ensoq.yahatapp.dev", production: true, previews: true },
+      ],
+      workersDev: false,
+      previewUrls: false,
       assets: {
         notFoundHandling: "single-page-application",
         runWorkerFirst: ["/api/*"],

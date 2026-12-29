@@ -38,7 +38,7 @@ Workers Builds のデフォルトは `wrangler` になっているため、**Set
 - **Build command**: （空欄でOK。`cf deploy` / `cf previews deploy` が内部で `vite build` を実行するため二重ビルドを防げます）
 - **Deploy command（Production）**:
   ```sh
-  pnpm exec cf d1 migrations apply "$CLOUDFLARE_D1_ID" && pnpm exec cf deploy
+  pnpm exec cf d1 migrations apply "$CLOUDFLARE_D1_ID" && pnpm exec cf deploy --force
   ```
 - **Preview command（Preview / PR）**:
   ```sh
