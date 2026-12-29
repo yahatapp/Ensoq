@@ -10,6 +10,11 @@ describe("stripHtmlToText", () => {
   it("unwraps CDATA blocks", () => {
     expect(stripHtmlToText(`<![CDATA[<p>Hello &amp; world</p>]]>`)).toBe("Hello & world");
   });
+
+  it("strips script and style blocks even with spaces in closing tags", () => {
+    const input = `<p>Safe</p><script type="text/javascript">evil();</script ><style>body{display:none}</style\t><span>Text</span>`;
+    expect(stripHtmlToText(input)).toBe("Safe Text");
+  });
 });
 
 describe("parseFeedXml", () => {

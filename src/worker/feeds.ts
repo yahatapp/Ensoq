@@ -71,12 +71,100 @@ function decodeHtmlEntities(input: string): string {
     .replace(/&amp;/g, "&");
 }
 
+function isTagNameChar(ch: string): boolean {
+  const code = ch.charCodeAt(0);
+  return (
+    (code >= 65 && code <= 90) ||
+    (code >= 97 && code <= 122) ||
+    (code >= 48 && code <= 57) ||
+    ch === "-" ||
+    ch === ":"
+  );
+}
+
+function findTagEnd(input: string, start: number): number {
+  let quote: string | null = null;
+  for (let i = start; i < input.length; i++) {
+    const ch = input[i];
+    if (quote) {
+      if (ch === quote) quote = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+    } else if (ch === ">") {
+      return i;
+    }
+  }
+  return -1;
+}
+
+function removeHtmlTags(input: string): string {
+  const out: string[] = [];
+  let skipUntilTag: "script" | "style" | null = null;
+  let i = 0;
+
+  while (i < input.length) {
+    if (input[i] !== "<") {
+      if (!skipUntilTag) out.push(input[i]);
+      i++;
+      continue;
+    }
+
+    let j = i + 1;
+    let isClosing = false;
+    if (j < input.length && input[j] === "/") {
+      isClosing = true;
+      j++;
+    }
+
+    const nameStart = j;
+    while (j < input.length && isTagNameChar(input[j])) {
+      j++;
+    }
+    const tagName = input.slice(nameStart, j).toLowerCase();
+    const tagEnd = findTagEnd(input, j);
+
+    if (tagEnd === -1) {
+      // Drop incomplete trailing tag markup instead of leaving raw `<...`.
+      break;
+    }
+
+    if (skipUntilTag) {
+      if (isClosing && tagName === skipUntilTag) {
+        skipUntilTag = null;
+        out.push(" ");
+      }
+      i = tagEnd + 1;
+      continue;
+    }
+
+    if (!isClosing && (tagName === "script" || tagName === "style")) {
+      const selfClosing = input[tagEnd - 1] === "/";
+      if (!selfClosing) {
+        skipUntilTag = tagName;
+      }
+      out.push(" ");
+      i = tagEnd + 1;
+      continue;
+    }
+
+    // Only treat `<...>` as a tag when it starts with a valid tag name, comment, or declaration.
+    if (tagName.length > 0 || input[i + 1] === "!" || input[i + 1] === "?") {
+      out.push(" ");
+      i = tagEnd + 1;
+    } else {
+      out.push(input[i]);
+      i++;
+    }
+  }
+
+  return out.join("");
+}
+
 export function stripHtmlToText(input: string): string {
   const decoded = decodeHtmlEntities(input);
-  const withoutScripts = decoded
-    .replace(/<script[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style[\s\S]*?<\/style>/gi, " ");
-  const stripped = withoutScripts.replace(/<[^>]+>/g, " ");
+  const stripped = removeHtmlTags(decoded);
   return decodeHtmlEntities(stripped).replace(/\s+/g, " ").trim();
 }
 
