@@ -128,7 +128,7 @@ export function TodayView({
               type="button"
               disabled={actionBusy !== null}
               onClick={onLoadSample}
-              class="touch-target w-full inline-flex items-center justify-center gap-2 px-6 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium active:opacity-80 active:scale-[0.98] disabled:opacity-60 transition-transform cursor-pointer"
+              class="touch-target w-full inline-flex items-center justify-center gap-2 px-6 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium hover:opacity-90 active:opacity-80 active:scale-[0.98] disabled:opacity-60 transition-transform cursor-pointer"
             >
               <IconSparkles className="w-4 h-4" />
               <span>{actionBusy === "seed" ? "Loading sample..." : "Load Sample Digest (Demo)"}</span>
@@ -138,7 +138,7 @@ export function TodayView({
               type="button"
               disabled={actionBusy !== null}
               onClick={onGenerateLive}
-              class="touch-target w-full inline-flex items-center justify-center gap-2 px-6 rounded-md-full bg-md-secondary-container text-md-on-secondary-container text-md-label-large font-medium active:opacity-80 active:scale-[0.98] disabled:opacity-60 transition-transform cursor-pointer"
+              class="touch-target w-full inline-flex items-center justify-center gap-2 px-6 rounded-md-full bg-md-secondary-container text-md-on-secondary-container text-md-label-large font-medium hover:opacity-90 active:opacity-80 active:scale-[0.98] disabled:opacity-60 transition-transform cursor-pointer"
             >
               <IconRefresh className="w-4 h-4" />
               <span>{actionBusy === "generate" ? "Generating..." : "Generate via Workers AI"}</span>
@@ -161,7 +161,7 @@ export function TodayView({
           <button
             type="button"
             onClick={onLoadSample}
-            class="touch-target inline-flex items-center gap-2 px-5 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium active:opacity-80 transition-opacity cursor-pointer"
+            class="touch-target inline-flex items-center gap-2 px-5 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium hover:opacity-90 active:opacity-80 transition-opacity cursor-pointer"
           >
             Load Sample Digest
           </button>
@@ -184,7 +184,7 @@ export function TodayView({
           <button
             type="button"
             onClick={onBackToArchive}
-            class="touch-target inline-flex items-center gap-2 px-3 -ml-3 rounded-md-full text-md-label-large font-medium text-md-primary active:bg-md-surface-container-high transition-colors cursor-pointer"
+            class="touch-target inline-flex items-center gap-2 px-3 -ml-3 rounded-md-full text-md-label-large font-medium text-md-primary hover:bg-md-surface-container-high active:bg-md-surface-container-high transition-colors cursor-pointer"
           >
             <IconArrowLeft className="w-4 h-4" />
             <span>Back to Archive</span>
@@ -234,8 +234,12 @@ export function TodayView({
         </div>
 
         {/* Category filter chips & optional refresh */}
-        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by category">
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <div
+            class="chip-scroller flex items-center gap-2 min-w-0 flex-1"
+            role="group"
+            aria-label="Filter by category"
+          >
             <FilterChip
               active={activeCategory === "all"}
               label="All"
@@ -257,7 +261,7 @@ export function TodayView({
               disabled={actionBusy !== null}
               onClick={onGenerateLive}
               aria-label="Generate today's digest with Workers AI"
-              class="touch-target inline-flex items-center justify-center rounded-md-full bg-md-surface-container-low text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.95] disabled:opacity-50 transition-transform cursor-pointer"
+              class="touch-target shrink-0 inline-flex items-center justify-center rounded-md-full bg-md-surface-container-low text-md-on-surface-variant hover:bg-md-surface-container-high active:bg-md-surface-container-high active:scale-[0.95] disabled:opacity-50 transition-transform cursor-pointer"
             >
               <IconRefresh className={actionBusy === "generate" ? "w-4 h-4 animate-spin" : "w-4 h-4"} />
             </button>
@@ -329,8 +333,8 @@ function FilterChip({ active, label, onClick }: FilterChipProps) {
       aria-pressed={active}
       class={
         active
-          ? "min-h-11 px-4 rounded-md-small text-md-label-large font-medium whitespace-nowrap bg-md-secondary-container text-md-on-secondary-container active:scale-[0.96] transition-transform cursor-pointer"
-          : "min-h-11 px-4 rounded-md-small text-md-label-large font-medium whitespace-nowrap bg-md-surface-container-low text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.96] transition-transform cursor-pointer"
+          ? "touch-target snap-start shrink-0 px-4 rounded-md-small text-md-label-large font-medium whitespace-nowrap bg-md-secondary-container text-md-on-secondary-container hover:opacity-90 active:scale-[0.96] transition-transform cursor-pointer"
+          : "touch-target snap-start shrink-0 px-4 rounded-md-small text-md-label-large font-medium whitespace-nowrap bg-md-surface-container-low text-md-on-surface-variant hover:bg-md-surface-container-high active:bg-md-surface-container-high active:scale-[0.96] transition-transform cursor-pointer"
       }
     >
       {label}

@@ -39,7 +39,7 @@ export function ThemeToggle() {
       type="button"
       onClick={handleToggle}
       aria-label="Toggle color theme"
-      class="touch-target inline-flex items-center justify-center rounded-md-full text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.95] transition-transform cursor-pointer"
+      class="touch-target inline-flex items-center justify-center rounded-md-full text-md-on-surface-variant hover:bg-md-surface-container-high active:bg-md-surface-container-high active:scale-[0.95] transition-transform cursor-pointer"
     >
       <span class="theme-icon-dark items-center justify-center">
         <IconMoon className="w-5 h-5" />

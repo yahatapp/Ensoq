@@ -8,6 +8,7 @@ interface ArchiveViewProps {
   error: string | null;
   onSelectDate: (date: string) => void;
   onLoadSample: () => void;
+  onRetry: () => void;
   actionBusy: boolean;
 }
 
@@ -18,10 +19,11 @@ export function ArchiveView({
   error,
   onSelectDate,
   onLoadSample,
+  onRetry,
   actionBusy,
 }: ArchiveViewProps) {
   return (
-    <div class="reading-column space-y-6">
+    <div class="space-y-6">
       <header class="space-y-2">
         <div class="flex items-center gap-2">
           <h1 class="text-md-headline-medium font-semibold tracking-tight text-md-on-surface">
@@ -50,8 +52,15 @@ export function ArchiveView({
           ))}
         </div>
       ) : error && items.length === 0 ? (
-        <div role="alert" class="rounded-md-large bg-md-error-container text-md-on-error-container p-6">
+        <div role="alert" class="rounded-md-large bg-md-error-container text-md-on-error-container p-6 space-y-4">
           <p class="text-md-body-medium">{error}</p>
+          <button
+            type="button"
+            onClick={onRetry}
+            class="touch-target inline-flex items-center gap-2 px-5 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium hover:opacity-90 active:opacity-80 transition-opacity cursor-pointer"
+          >
+            Retry
+          </button>
         </div>
       ) : items.length === 0 ? (
         <div class="rounded-md-large bg-md-surface-container-low p-8 text-center space-y-4">
@@ -62,7 +71,7 @@ export function ArchiveView({
             type="button"
             disabled={actionBusy}
             onClick={onLoadSample}
-            class="touch-target inline-flex items-center gap-2 px-5 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium cursor-pointer"
+            class="touch-target inline-flex items-center gap-2 px-5 rounded-md-full bg-md-primary text-md-on-primary text-md-label-large font-medium hover:opacity-90 active:opacity-80 transition-opacity cursor-pointer"
           >
             <IconSparkles className="w-4 h-4" />
             <span>{actionBusy ? "Loading..." : "Load Sample Digests"}</span>
@@ -75,7 +84,7 @@ export function ArchiveView({
               <button
                 type="button"
                 onClick={() => onSelectDate(item.date)}
-                class="w-full text-left rounded-md-large bg-md-surface-container-low active:bg-md-surface-container-high active:scale-[0.99] p-5 transition-transform cursor-pointer space-y-2"
+                class="w-full text-left rounded-md-large bg-md-surface-container-low border border-md-outline-variant/40 hover:bg-md-surface-container active:bg-md-surface-container-high active:scale-[0.99] p-5 transition-colors cursor-pointer space-y-2"
               >
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <span class="text-md-label-large font-medium text-md-primary tabular-nums">

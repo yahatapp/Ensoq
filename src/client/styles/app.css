@@ -22,6 +22,8 @@
     -webkit-font-smoothing: antialiased;
     -webkit-tap-highlight-color: transparent;
     text-rendering: optimizeLegibility;
+    scroll-padding-top: calc(4.25rem + env(safe-area-inset-top, 0px));
+    scroll-padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
   }
 
   body {
@@ -30,6 +32,16 @@
     background-color: var(--md-sys-color-surface);
     color: var(--md-sys-color-on-surface);
     overscroll-behavior-y: contain;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+
+  :where(a, code) {
+    overflow-wrap: anywhere;
   }
 
   button,
@@ -58,12 +70,23 @@
   margin-inline: auto;
 }
 
+.chip-scroller {
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.chip-scroller::-webkit-scrollbar {
+  display: none;
+}
+
 .reading-paragraph {
   font-size: var(--md-sys-typescale-reading-en-size);
   line-height: var(--md-sys-typescale-reading-en-line-height);
   font-weight: var(--md-sys-typescale-reading-en-weight);
   color: var(--md-sys-color-on-surface);
   letter-spacing: var(--md-sys-typescale-reading-en-tracking);
+  text-wrap: pretty;
 }
 
 .reading-paragraph[data-font-scale="large"] {
@@ -85,6 +108,12 @@
   transition:
     background-color var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard),
     color var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard);
+}
+
+@media (hover: hover) {
+  .sentence-unit:hover {
+    background-color: color-mix(in srgb, var(--md-sys-color-surface-container-high) 70%, transparent);
+  }
 }
 
 .sentence-unit:active {
@@ -111,6 +140,12 @@
   font-size: var(--md-sys-typescale-reading-ja-large-size);
 }
 
+@media (hover: hover) {
+  .sentence-unit[data-lang="ja"]:hover {
+    background-color: color-mix(in srgb, var(--md-sys-color-secondary-container) 88%, var(--md-sys-color-secondary));
+  }
+}
+
 .sentence-unit[data-lang="ja"]:active {
   background-color: color-mix(in srgb, var(--md-sys-color-secondary-container) 80%, var(--md-sys-color-secondary));
 }
@@ -123,6 +158,12 @@
   transition:
     opacity var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard),
     background-color var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard);
+}
+
+@media (hover: hover) {
+  .topic-title-swap:hover {
+    background-color: color-mix(in srgb, var(--md-sys-color-surface-container-high) 65%, transparent);
+  }
 }
 
 .topic-title-swap:active {
