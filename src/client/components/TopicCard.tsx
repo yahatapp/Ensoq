@@ -52,33 +52,33 @@ export function TopicCard({
       id={`topic-${topic.id}`}
       class={
         isRead
-          ? "rounded-md-large bg-md-surface-container-low/75 p-md-5 transition-colors"
-          : "rounded-md-large bg-md-surface-container-low p-md-5 transition-colors"
+          ? "rounded-md-large bg-md-surface-container-low/75 p-5 transition-colors"
+          : "rounded-md-large bg-md-surface-container-low p-5 transition-colors"
       }
       aria-labelledby={`title-${topic.id}`}
     >
       {/* Topic header row */}
-      <div class="flex flex-wrap items-center justify-between gap-md-2 mb-md-3">
-        <div class="flex items-center gap-md-2 flex-wrap">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-2 flex-wrap">
           <span
-            class={`inline-flex items-center px-md-3 py-md-1 rounded-md-full text-[0.75rem] font-medium ${getCategoryChipClass(topic.category)}`}
+            class={`inline-flex items-center px-3 py-1 rounded-md-full text-md-label-medium font-medium ${getCategoryChipClass(topic.category)}`}
           >
             {CATEGORY_LABELS[topic.category].en}
           </span>
-          <span class="text-[0.75rem] text-md-on-surface-variant tabular-nums">
+          <span class="text-md-label-medium text-md-on-surface-variant tabular-nums">
             {topic.wordCount} words · ~{readMinutes} min
           </span>
         </div>
 
-        <div class="flex items-center gap-md-1">
+        <div class="flex items-center gap-1">
           <button
             type="button"
             onClick={() => onToggleTopicAll(topic.id)}
             aria-pressed={allJa}
             class={
               allJa
-                ? "touch-target inline-flex items-center gap-md-1 px-md-3 rounded-md-full text-[0.75rem] font-medium bg-md-primary-container text-md-on-primary-container active:scale-[0.96] transition-transform cursor-pointer"
-                : "touch-target inline-flex items-center gap-md-1 px-md-3 rounded-md-full text-[0.75rem] font-medium text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.96] transition-transform cursor-pointer"
+                ? "touch-target inline-flex items-center gap-1 px-3 rounded-md-full text-md-label-medium font-medium bg-md-primary-container text-md-on-primary-container active:scale-[0.96] transition-transform cursor-pointer"
+                : "touch-target inline-flex items-center gap-1 px-3 rounded-md-full text-md-label-medium font-medium text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.96] transition-transform cursor-pointer"
             }
           >
             <IconTranslate className="w-4 h-4" />
@@ -91,8 +91,8 @@ export function TopicCard({
             aria-pressed={isRead}
             class={
               isRead
-                ? "touch-target inline-flex items-center gap-md-1 px-md-3 rounded-md-full text-[0.75rem] font-medium bg-md-secondary-container text-md-on-secondary-container active:scale-[0.96] transition-transform cursor-pointer"
-                : "touch-target inline-flex items-center gap-md-1 px-md-3 rounded-md-full text-[0.75rem] font-medium text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.96] transition-transform cursor-pointer"
+                ? "touch-target inline-flex items-center gap-1 px-3 rounded-md-full text-md-label-medium font-medium bg-md-secondary-container text-md-on-secondary-container active:scale-[0.96] transition-transform cursor-pointer"
+                : "touch-target inline-flex items-center gap-1 px-3 rounded-md-full text-md-label-medium font-medium text-md-on-surface-variant active:bg-md-surface-container-high active:scale-[0.96] transition-transform cursor-pointer"
             }
           >
             <IconCheck className="w-4 h-4" />
@@ -102,7 +102,7 @@ export function TopicCard({
       </div>
 
       {/* Swappable topic headline */}
-      <h2 id={`title-${topic.id}`} class="text-[1.25rem] leading-snug font-semibold text-md-on-surface mb-md-4">
+      <h2 id={`title-${topic.id}`} class="text-md-title-large leading-snug font-semibold text-md-on-surface mb-4">
         <span
           role="button"
           tabIndex={0}
@@ -161,7 +161,7 @@ export function TopicCard({
       </p>
 
       {/* Subtle footer metadata */}
-      <div class="mt-md-5 pt-md-3 border-t border-md-outline-variant/35 flex flex-wrap items-center justify-between gap-md-2 text-[0.75rem] text-md-on-surface-variant">
+      <div class="mt-5 pt-3 border-t border-md-outline-variant/35 flex flex-wrap items-center justify-between gap-2 text-md-label-medium text-md-on-surface-variant">
         <span class="tabular-nums">
           {swappedCount === 0
             ? "Tap any sentence to swap EN ⇄ JA"
@@ -177,7 +177,7 @@ export function TopicCard({
               e.preventDefault();
             }
           }}
-          class="touch-target inline-flex items-center gap-md-1 px-md-2 -mr-md-2 rounded-md-full font-medium text-md-primary active:bg-md-surface-container-high transition-colors"
+          class="touch-target inline-flex items-center gap-1 px-2 -mr-2 rounded-md-full font-medium text-md-primary active:bg-md-surface-container-high transition-colors"
         >
           <span>{topic.sourceName}</span>
           <IconExternal className="w-3.5 h-3.5" />

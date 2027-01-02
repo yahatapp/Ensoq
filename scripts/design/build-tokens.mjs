@@ -88,12 +88,18 @@ function renderTailwindTheme(lightColorTokens, staticSysTokens) {
   for (const t of staticSysTokens) {
     if (t.path[2] === "shape" && t.path[3] === "corner") {
       lines.push(`  --radius-md-${t.path[4]}: var(${toVarName(t)});`);
-    } else if (t.path[2] === "spacing") {
-      lines.push(`  --spacing-md-${t.path[3]}: var(${toVarName(t)});`);
     } else if (t.path[2] === "breakpoint") {
       lines.push(`  --breakpoint-md-${t.path[3]}: ${formatValue(t)};`);
     } else if (t.path[2] === "typescale" && t.path[3] === "font") {
       lines.push(`  --font-md-${t.path[4]}: var(${toVarName(t)});`);
+    } else if (t.path[2] === "typescale" && t.path[4] === "size") {
+      lines.push(`  --text-md-${t.path[3]}: var(${toVarName(t)});`);
+    } else if (t.path[2] === "typescale" && t.path[4] === "line-height") {
+      lines.push(`  --text-md-${t.path[3]}--line-height: var(${toVarName(t)});`);
+    } else if (t.path[2] === "elevation" && t.path[4] === "shadow") {
+      lines.push(`  --shadow-md-${t.path[3]}: var(${toVarName(t)});`);
+    } else if (t.path[2] === "motion" && t.path[3] === "easing") {
+      lines.push(`  --ease-md-${t.path[4]}: var(${toVarName(t)});`);
     }
   }
   lines.push("}");
@@ -162,7 +168,7 @@ async function main() {
     "design/tokens/sys.shape.tokens.json",
     "design/tokens/sys.elevation.tokens.json",
     "design/tokens/sys.motion.tokens.json",
-    "design/tokens/sys.spacing.tokens.json",
+    "design/tokens/sys.layout.tokens.json",
   ]);
 
   const css = [
@@ -175,7 +181,7 @@ async function main() {
     "  /* M3 System Color Roles (Light Theme) */",
     renderVarsBlock(lightColorTokens),
     "",
-    "  /* M3 Typography, Shape, Elevation, Motion & Spacing */",
+    "  /* M3 Typography, Shape, Elevation, Motion & Layout Guardrails */",
     renderVarsBlock(staticSysTokens),
     "}",
     "",

@@ -76,9 +76,9 @@ export function ShortcutDialog({ open, onClose }: ShortcutDialogProps) {
       aria-labelledby="shortcut-dialog-title"
       {...({ closedby: "any" } as Record<string, string>)}
     >
-      <div class="p-md-6">
-        <div class="flex items-center justify-between gap-md-4 mb-md-4">
-          <h1 id="shortcut-dialog-title" class="text-[1.375rem] font-medium text-md-on-surface">
+      <div class="p-6">
+        <div class="flex items-center justify-between gap-4 mb-4">
+          <h1 id="shortcut-dialog-title" class="text-md-title-large font-medium text-md-on-surface">
             Keyboard Shortcuts
           </h1>
           <form method="dialog">
@@ -93,25 +93,25 @@ export function ShortcutDialog({ open, onClose }: ShortcutDialogProps) {
           </form>
         </div>
 
-        <p class="text-[0.875rem] text-md-on-surface-variant mb-md-5">
+        <p class="text-md-body-medium text-md-on-surface-variant mb-5">
           Read smoothly without touching the mouse. Press{" "}
           <kbd class="keycap">Space</kbd> to swap only the focused sentence in place.
         </p>
 
-        <ul class="space-y-md-2">
+        <ul class="space-y-2">
           {SHORTCUTS.map((item) => (
             <li
               key={item.label}
-              class="flex items-center justify-between gap-md-4 rounded-md-medium bg-md-surface-container-low px-md-4 py-md-3"
+              class="flex items-center justify-between gap-4 rounded-md-medium bg-md-surface-container-low px-4 py-3"
             >
               <div>
-                <div class="text-[0.875rem] font-medium text-md-on-surface">{item.label}</div>
-                <div class="text-[0.75rem] text-md-on-surface-variant">{item.detail}</div>
+                <div class="text-md-body-medium font-medium text-md-on-surface">{item.label}</div>
+                <div class="text-md-body-small text-md-on-surface-variant">{item.detail}</div>
               </div>
-              <div class="flex items-center gap-md-1 shrink-0">
+              <div class="flex items-center gap-1 shrink-0">
                 {item.keys.map((k, idx) => (
-                  <span key={k} class="inline-flex items-center gap-md-1">
-                    {idx > 0 && <span class="text-[0.75rem] text-md-outline">/</span>}
+                  <span key={k} class="inline-flex items-center gap-1">
+                    {idx > 0 && <span class="text-md-body-small text-md-outline">/</span>}
                     <kbd class="keycap">{k}</kbd>
                   </span>
                 ))}

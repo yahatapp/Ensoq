@@ -49,26 +49,26 @@
 }
 
 .safe-bottom {
-  padding-bottom: max(var(--md-sys-spacing-2), env(safe-area-inset-bottom));
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
 }
 
 .app-column {
   width: 100%;
-  max-width: 42rem;
+  max-width: var(--md-sys-typescale-reading-en-max-width);
   margin-inline: auto;
 }
 
 .reading-paragraph {
   font-size: var(--md-sys-typescale-reading-en-size);
-  line-height: 1.95;
+  line-height: var(--md-sys-typescale-reading-en-line-height);
   font-weight: var(--md-sys-typescale-reading-en-weight);
   color: var(--md-sys-color-on-surface);
-  letter-spacing: 0.005em;
+  letter-spacing: var(--md-sys-typescale-reading-en-tracking);
 }
 
 .reading-paragraph[data-font-scale="large"] {
-  font-size: 1.25rem;
-  line-height: 2.05;
+  font-size: var(--md-sys-typescale-reading-en-large-size);
+  line-height: var(--md-sys-typescale-reading-en-large-line-height);
 }
 
 /* Touch-first inline sentence swap unit: keeps prose flowing like a natural paragraph */
@@ -88,7 +88,7 @@
 }
 
 .sentence-unit:active {
-  background-color: color-mix(in srgb, var(--md-sys-color-primary-container) 60%, transparent);
+  background-color: color-mix(in srgb, var(--md-sys-color-secondary-container) 60%, transparent);
 }
 
 /* Shown only after explicit keyboard navigation (j/k/n/p) */
@@ -100,21 +100,19 @@
 }
 
 .sentence-unit[data-lang="ja"] {
-  background-color: var(--md-sys-color-primary-container);
-  color: var(--md-sys-color-on-primary-container);
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
   font-size: var(--md-sys-typescale-reading-ja-size);
-  line-height: var(--md-sys-typescale-reading-ja-line-height);
   padding-inline: 0.28em;
   padding-block: 0.12em;
 }
 
 .reading-paragraph[data-font-scale="large"] .sentence-unit[data-lang="ja"] {
-  font-size: 1.0625rem;
-  line-height: 1.85;
+  font-size: var(--md-sys-typescale-reading-ja-large-size);
 }
 
 .sentence-unit[data-lang="ja"]:active {
-  background-color: color-mix(in srgb, var(--md-sys-color-primary-container) 80%, var(--md-sys-color-primary));
+  background-color: color-mix(in srgb, var(--md-sys-color-secondary-container) 80%, var(--md-sys-color-secondary));
 }
 
 .topic-title-swap {
@@ -132,8 +130,8 @@
 }
 
 .topic-title-swap[data-lang="ja"] {
-  color: var(--md-sys-color-on-primary-container);
-  background-color: color-mix(in srgb, var(--md-sys-color-primary-container) 65%, transparent);
+  color: var(--md-sys-color-on-secondary-container);
+  background-color: color-mix(in srgb, var(--md-sys-color-secondary-container) 65%, transparent);
   padding-inline: 0.25em;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
