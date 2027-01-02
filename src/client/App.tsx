@@ -420,6 +420,7 @@ export function App() {
       onNavigate={handleNavigate}
       onToggleFontScale={toggleFontScale}
       onToggleGlobalSwap={toggleGlobalSwap}
+      onOpenShortcuts={() => setShortcutOpen(true)}
     >
       {activeView === "today" ? (
         <TodayView
@@ -455,6 +456,7 @@ export function App() {
           error={archiveError}
           onSelectDate={(date) => void loadByDate(date)}
           onLoadSample={() => void handleLoadSample()}
+          onRetry={() => void loadArchive()}
           actionBusy={actionBusy !== null}
         />
       )}

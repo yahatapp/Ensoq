@@ -1,0 +1,17 @@
+{
+  "$description": "M3 layout guardrails: Window Size Class breakpoints and minimum accessible touch target. Generic spacing uses Tailwind CSS standard 4px scale.",
+  "md": {
+    "sys": {
+      "breakpoint": {
+        "compact": { "$type": "dimension", "$value": "0px" },
+        "medium": { "$type": "dimension", "$value": "600px" },
+        "expanded": { "$type": "dimension", "$value": "840px" },
+        "large": { "$type": "dimension", "$value": "1200px" },
+        "extra-large": { "$type": "dimension", "$value": "1600px" }
+      },
+      "touch-target": {
+        "min": { "$type": "dimension", "$value": "48px" }
+      }
+    }
+  }
+}

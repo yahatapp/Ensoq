@@ -4,36 +4,56 @@
  * from a single seed color using @material/material-color-utilities (HCT).
  *
  * Usage:
- *   node scripts/design/generate-m3-tokens.mjs [--seed "#F59E0B"] [--contrast 0.0]
+ *   node scripts/design/generate-m3-tokens.mjs [--seed "#3F624D"] [--scheme "neutral"] [--contrast 0.0]
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import {
   Hct,
   MaterialDynamicColors,
+  SchemeContent,
+  SchemeFidelity,
+  SchemeMonochrome,
+  SchemeNeutral,
   SchemeTonalSpot,
+  SchemeVibrant,
   argbFromHex,
   hexFromArgb,
 } from "@material/material-color-utilities";
 
-const DEFAULT_SEED = "#F59E0B";
+const DEFAULT_SEED = "#3F624D";
+const DEFAULT_SCHEME = "neutral";
 const DEFAULT_CONTRAST = 0.0;
 const TONES = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 98, 99, 100];
 
+const SCHEMES = {
+  "tonal-spot": SchemeTonalSpot,
+  neutral: SchemeNeutral,
+  fidelity: SchemeFidelity,
+  monochrome: SchemeMonochrome,
+  content: SchemeContent,
+  vibrant: SchemeVibrant,
+};
+
 function parseArgs(argv) {
   let seed = DEFAULT_SEED;
+  let scheme = DEFAULT_SCHEME;
   let contrast = DEFAULT_CONTRAST;
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--seed" && argv[i + 1]) seed = argv[++i];
+    else if (argv[i] === "--scheme" && argv[i + 1]) scheme = argv[++i].toLowerCase();
     else if (argv[i] === "--contrast" && argv[i + 1]) contrast = Number(argv[++i]);
   }
   if (!/^#[0-9a-fA-F]{6}$/.test(seed)) {
     throw new Error(`Invalid --seed hex color "${seed}". Expected #RRGGBB.`);
   }
+  if (!SCHEMES[scheme]) {
+    throw new Error(`Invalid --scheme "${scheme}". Expected one of: ${Object.keys(SCHEMES).join(", ")}.`);
+  }
   if (!Number.isFinite(contrast) || contrast < -1 || contrast > 1) {
     throw new Error(`Invalid --contrast "${contrast}". Expected -1.0 to 1.0.`);
   }
-  return { seed: seed.toUpperCase(), contrast };
+  return { seed: seed.toUpperCase(), scheme, contrast };
 }
 
 function toKebab(name) {
@@ -103,7 +123,7 @@ function buildPaletteGroup(palette) {
   return out;
 }
 
-function buildSchemeTokens(scheme, themeName, seed, contrast) {
+function buildSchemeTokens(scheme, themeName, seed, schemeName, contrast) {
   const color = {};
   for (const role of ROLE_NAMES) {
     const dynColor = MaterialDynamicColors[role];
@@ -114,7 +134,7 @@ function buildSchemeTokens(scheme, themeName, seed, contrast) {
     };
   }
   return {
-    $description: `M3 ${themeName} semantic color roles generated from seed ${seed} (contrast ${contrast})`,
+    $description: `M3 ${themeName} semantic color roles generated from seed ${seed} (scheme ${schemeName}, contrast ${contrast})`,
     md: {
       sys: {
         color,
@@ -124,13 +144,14 @@ function buildSchemeTokens(scheme, themeName, seed, contrast) {
 }
 
 function main() {
-  const { seed, contrast } = parseArgs(process.argv.slice(2));
+  const { seed, scheme, contrast } = parseArgs(process.argv.slice(2));
+  const SchemeClass = SCHEMES[scheme];
   const sourceHct = Hct.fromInt(argbFromHex(seed));
-  const lightScheme = new SchemeTonalSpot(sourceHct, false, contrast);
-  const darkScheme = new SchemeTonalSpot(sourceHct, true, contrast);
+  const lightScheme = new SchemeClass(sourceHct, false, contrast);
+  const darkScheme = new SchemeClass(sourceHct, true, contrast);
 
   const refTokens = {
-    $description: `M3 HCT tonal reference palettes generated from starter seed ${seed} (H:${Math.round(sourceHct.hue)}, C:${Math.round(sourceHct.chroma)}, T:${Math.round(sourceHct.tone)})`,
+    $description: `M3 HCT tonal reference palettes generated from seed ${seed} (scheme ${scheme}, H:${Math.round(sourceHct.hue)}, C:${Math.round(sourceHct.chroma)}, T:${Math.round(sourceHct.tone)})`,
     md: {
       ref: {
         palette: {
@@ -153,15 +174,15 @@ function main() {
   );
   writeFileSync(
     resolve(outDir, "sys.color.light.tokens.json"),
-    `${JSON.stringify(buildSchemeTokens(lightScheme, "light", seed, contrast), null, 2)}\n`,
+    `${JSON.stringify(buildSchemeTokens(lightScheme, "light", seed, scheme, contrast), null, 2)}\n`,
   );
   writeFileSync(
     resolve(outDir, "sys.color.dark.tokens.json"),
-    `${JSON.stringify(buildSchemeTokens(darkScheme, "dark", seed, contrast), null, 2)}\n`,
+    `${JSON.stringify(buildSchemeTokens(darkScheme, "dark", seed, scheme, contrast), null, 2)}\n`,
   );
 
   console.log(
-    `Generated M3 tokens from seed ${seed} (H:${Math.round(sourceHct.hue)} C:${Math.round(sourceHct.chroma)} T:${Math.round(sourceHct.tone)}, contrast:${contrast})`,
+    `Generated M3 tokens from seed ${seed} (scheme:${scheme}, H:${Math.round(sourceHct.hue)} C:${Math.round(sourceHct.chroma)} T:${Math.round(sourceHct.tone)}, contrast:${contrast})`,
   );
   console.log("  - design/tokens/ref.color.tokens.json");
   console.log("  - design/tokens/sys.color.light.tokens.json");
